@@ -1,0 +1,41 @@
+﻿:root{
+  --bg: #f7fbff;
+  --accent: #ffd57f;
+  --shadow: rgba(11,22,40,0.12);
+}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  background:var(--bg);
+}
+.dorimon{
+  position:fixed;
+  right:24px;
+  bottom:24px;
+  width:160px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+  user-select:none;
+  cursor:pointer;
+}
+.sprite{width:160px;height:auto;filter:drop-shadow(0 6px 12px var(--shadow));
+  transform-origin:50% 60%;
+  animation:breathe 3s ease-in-out infinite;
+}
+@keyframes breathe{0%,100%{transform:translateY(0) scale(1);}50%{transform:translateY(-3px) scale(1.02);}}
+.eye{transition:transform 120ms ease;transform-origin:50% 50%;}
+.eye.blink{transform:scaleY(0.14);}
+.bubble{
+  background:white;border-radius:12px;padding:8px 10px;font-size:14px;box-shadow:0 6px 18px rgba(18,22,35,0.1);
+  transform-origin:bottom center; transform:translateY(6px) scale(0.98);opacity:0.98;max-width:200px;text-align:center;
+}
+.controls{display:flex;gap:6px}
+.btn{background:#fff;border:1px solid #eee;padding:6px 10px;border-radius:8px;font-size:13px;cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.dorimon.pet .sprite{animation:pet 300ms ease forwards}
+@keyframes pet{0%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(-3deg)}100%{transform:translateY(0) rotate(0)}}
+.heart{position:absolute;right:48px;bottom:96px;font-size:18px;animation:rise 900ms ease forwards}
+@keyframes rise{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-36px);opacity:0}}

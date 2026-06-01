@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dorimon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="dorimon" class="dorimon" aria-label="Dorimon mascot">
+    <svg class="sprite" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img">
+      <!-- body -->
+      <ellipse cx="100" cy="115" rx="72" ry="60" fill="#ffd57f" />
+      <!-- ears -->
+      <ellipse cx="50" cy="70" rx="20" ry="28" fill="#ffd57f" />
+      <ellipse cx="150" cy="70" rx="20" ry="28" fill="#ffd57f" />
+      <!-- cheeks -->
+      <circle cx="70" cy="120" r="8" fill="#ff9fb3" opacity="0.9" />
+      <circle cx="130" cy="120" r="8" fill="#ff9fb3" opacity="0.9" />
+      <!-- eyes -->
+      <g class="eyes">
+        <ellipse class="eye" cx="78" cy="100" rx="8" ry="12" fill="#1b1b1b" />
+        <ellipse class="eye" cx="122" cy="100" rx="8" ry="12" fill="#1b1b1b" />
+      </g>
+      <!-- mouth -->
+      <path class="mouth" d="M85 130 Q100 142 115 130" stroke="#4b2e2e" stroke-width="3" fill="none" stroke-linecap="round" />
+    </svg>
+
+    <div id="bubble" class="bubble" aria-live="polite">Hello! 💖</div>
+
+    <div class="controls">
+      <button id="feedBtn" class="btn">Feed</button>
+      <button id="petBtn" class="btn">Pet</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
